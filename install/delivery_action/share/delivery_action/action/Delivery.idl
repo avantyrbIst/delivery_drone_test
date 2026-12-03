@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from delivery_action/action/Delivery.action
+// generated code does not contain a copyright notice
+
+#include "geographic_msgs/msg/GeoPoint.idl"
+
+module delivery_action {
+  module action {
+    struct Delivery_Goal {
+      sequence<geographic_msgs::msg::GeoPoint> waypoints;
+    };
+    struct Delivery_Result {
+      boolean success;
+
+      string message;
+    };
+    struct Delivery_Feedback {
+      geographic_msgs::msg::GeoPoint current_pos;
+    };
+  };
+};

@@ -1,0 +1,16 @@
+{
+  "package_name": "delivery_action",
+  "output_dir": "/home/ros/delivery_drone_ws/build/delivery_action/rosidl_generator_type_description/delivery_action",
+  "idl_tuples": [
+    "/home/ros/delivery_drone_ws/build/delivery_action/rosidl_adapter/delivery_action:action/Delivery.idl"
+  ],
+  "include_paths": [
+    "geographic_msgs:/opt/ros/jazzy/share/geographic_msgs",
+    "unique_identifier_msgs:/opt/ros/jazzy/share/unique_identifier_msgs",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "action_msgs:/opt/ros/jazzy/share/action_msgs"
+  ]
+}

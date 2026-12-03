@@ -1,0 +1,17 @@
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes/delivery_client.py
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes/__init__.py
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes/delivery_server.py
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes/__pycache__/delivery_client.cpython-312.pyc
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes/__pycache__/__init__.cpython-312.pyc
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes/__pycache__/delivery_server.cpython-312.pyc
+/home/ros/delivery_drone_ws/install/delivery_nodes/share/ament_index/resource_index/packages/delivery_nodes
+/home/ros/delivery_drone_ws/install/delivery_nodes/share/delivery_nodes/package.xml
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes-0.0.0-py3.12.egg-info/entry_points.txt
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes-0.0.0-py3.12.egg-info/top_level.txt
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes-0.0.0-py3.12.egg-info/zip-safe
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes-0.0.0-py3.12.egg-info/SOURCES.txt
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes-0.0.0-py3.12.egg-info/PKG-INFO
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes-0.0.0-py3.12.egg-info/dependency_links.txt
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/python3.12/site-packages/delivery_nodes-0.0.0-py3.12.egg-info/requires.txt
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/delivery_nodes/client
+/home/ros/delivery_drone_ws/install/delivery_nodes/lib/delivery_nodes/server

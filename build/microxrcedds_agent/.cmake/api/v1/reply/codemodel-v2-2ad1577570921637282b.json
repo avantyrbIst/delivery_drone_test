@@ -1,0 +1,70 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-56385d3ea4a22d035ad0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "microxrcedds_agent",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "MicroXRCEAgent::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MicroXRCEAgent-Release-cb4a43fc890a759aff1a.json",
+					"name" : "MicroXRCEAgent",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microxrcedds_agent::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microxrcedds_agent-Release-ceb1a5bd60c64e0afcb2.json",
+					"name" : "microxrcedds_agent",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros/delivery_drone_ws/build/microxrcedds_agent",
+		"source" : "/home/ros/delivery_drone_ws/src/Micro-XRCE-DDS-Agent"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

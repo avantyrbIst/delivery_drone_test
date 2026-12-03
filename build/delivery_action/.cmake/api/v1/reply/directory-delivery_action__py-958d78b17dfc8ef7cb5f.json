@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "delivery_action__py",
+		"source" : "/home/ros/delivery_drone_ws/build/delivery_action/delivery_action__py"
+	}
+}

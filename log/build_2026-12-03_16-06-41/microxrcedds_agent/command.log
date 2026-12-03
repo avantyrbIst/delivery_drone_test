@@ -1,0 +1,4 @@
+Invoking command in '/home/ros/delivery_drone_ws/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ros/delivery_drone_ws/build/microxrcedds_agent -- -j12 -l12
+Invoked command in '/home/ros/delivery_drone_ws/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ros/delivery_drone_ws/build/microxrcedds_agent -- -j12 -l12
+Invoking command in '/home/ros/delivery_drone_ws/build/microxrcedds_agent': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ros/delivery_drone_ws/build/microxrcedds_agent
+Invoked command in '/home/ros/delivery_drone_ws/build/microxrcedds_agent' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ros/delivery_drone_ws/build/microxrcedds_agent

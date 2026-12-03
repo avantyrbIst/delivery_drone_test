@@ -1,0 +1,4 @@
+[0.000000] (-) TimerEvent: {}
+[0.000196] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.000226] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000245] (-) EventReactorShutdown: {}

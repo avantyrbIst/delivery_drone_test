@@ -1,0 +1,6 @@
+{
+  "package_name": "delivery_action",
+  "non_idl_tuples": [
+    "/home/ros/delivery_drone_ws/src/delivery_action:action/Delivery.action"
+  ]
+}
