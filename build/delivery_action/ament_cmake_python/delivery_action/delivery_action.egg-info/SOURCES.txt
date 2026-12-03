@@ -1,8 +1,0 @@
-setup.py
-delivery_action/__init__.py
-delivery_action.egg-info/PKG-INFO
-delivery_action.egg-info/SOURCES.txt
-delivery_action.egg-info/dependency_links.txt
-delivery_action.egg-info/top_level.txt
-delivery_action/action/__init__.py
-delivery_action/action/_delivery.py

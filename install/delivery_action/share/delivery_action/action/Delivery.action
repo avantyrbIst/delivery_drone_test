@@ -1,6 +1,0 @@
-geographic_msgs/GeoPoint[] waypoints
----
-bool success
-string message
----
-geographic_msgs/GeoPoint current_pos

@@ -1,3 +1,0 @@
-[console_scripts]
-client = delivery_nodes.delivery_client:main
-server = delivery_nodes.delivery_server:main

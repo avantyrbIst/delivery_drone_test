@@ -1,7 +1,0 @@
-/home/ros/delivery_drone_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/microxrcedds_client.dir
-/home/ros/delivery_drone_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/edit_cache.dir
-/home/ros/delivery_drone_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/rebuild_cache.dir
-/home/ros/delivery_drone_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/list_install_components.dir
-/home/ros/delivery_drone_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/install.dir
-/home/ros/delivery_drone_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/install/local.dir
-/home/ros/delivery_drone_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/install/strip.dir
