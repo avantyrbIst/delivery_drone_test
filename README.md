@@ -19,10 +19,11 @@
 ## 🚀 Инструкция по запуску
 
 ### 1. Сборка проекта
-Я сразу закинул папку `.venv` *(косяк, но делал я это по-быстрому)*. Активируем виртуальное окружение и собираем все ноды:
-
+Создаём venv, устанавливаем туда tkinter и создаём файл COLCON_BUILD_IGNORE
 ```bash
+python3 -m venv .venv --system-site-packages
 source .venv/bin/activate
+touch ~/delivery_drone_ws/.venv/COLCON_BUILD_IGNORE
 colcon build
 ```
 
